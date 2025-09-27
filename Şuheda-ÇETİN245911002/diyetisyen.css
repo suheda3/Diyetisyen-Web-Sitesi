@@ -1,0 +1,377 @@
+/* Genel sıfırlama ve temel stiller */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #6b0a0a;
+  color: white;
+  padding: 40px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+@media (max-width: 768px) {
+  .hizmetler {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hizmetler .kart {
+    width: 90%;
+  }
+}
+
+
+/* Menü düğmesi */
+#menu-dugmesi {
+  font-size: 40px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: none; /* Masaüstü görünümünde gizli */
+}
+
+/* Navigasyon menüsü */
+#ana-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+#ana-menu ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#ana-menu ul li a.active,
+#ana-menu ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Hero bölümü */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #f0f0f0;
+}
+
+.hero h2 {
+  margin-top: 0;
+  color: #6b0a0a;
+  
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 10px 0 20px;
+}
+
+.hero .btn {
+  background-color: #0faa36;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.hero img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 20px;
+
+  /* Ortalamak için eklenenlar */
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero .btn:hover {
+  background-color: #1aac63;
+}
+
+.hero img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.hizmetler {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 3rem 1rem;
+  background: #ffffff;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  color: #2e7d32;
+}
+
+.hizmetler h2 {
+  width: 100%;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.hizmetler .kart {
+  background-color: #e8f5e9;
+  border: 2px solid #81c784;
+  border-radius: 10px;
+  padding: 1.5rem;
+  width: 280px;
+  box-shadow: 0 4px 6px rgba(146, 12, 12, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.hizmetler .kart:hover {
+  transform: scale(1.03);
+}
+
+.hizmetler .kart h3 {
+  margin-bottom: 0.7rem;
+  color: #2e7d32;
+}
+
+.hizmetler .kart p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: #558b2f;
+}
+
+
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px 0;
+  background-color: #6b0a0a;
+  color: white;
+  margin-top: 40px;
+}
+
+/* Responsive - Mobil görünüm için */
+@media (max-width: 768px) {
+  #menu-dugmesi {
+    display: block; /* Mobilde göster */
+  }
+
+  #ana-menu {
+    display: none; /* Başlangıçta gizli */
+    background-color: #009688;
+    padding: 10px 20px;
+  }
+
+  #ana-menu.acik {
+    display: block; /* Menü açıkken göster */
+  }
+
+  #ana-menu ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* İletişim formu stili */
+.iletisim {
+  max-width: 600px;
+  margin: 3rem auto;
+  background-color: #cdf5c8;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px #6b0a0a;
+}
+
+.iletisim h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color:#6b0a0a;
+}
+
+.iletisim label {
+  display: block;
+  margin: 0.8rem 0 0.3rem 0;
+  font-weight: 600;
+  color: #6b0a0a;
+}
+
+.iletisim input,
+.iletisim textarea {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #6b0a0a;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  resize: vertical;
+  transition: border-color 0.3s;
+}
+
+.iletisim input:focus ,
+.iletisim textarea:focus {
+  
+  border-color: #6b0a0a;
+  outline: none;
+}
+
+.iletisim button {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #6b0a0a;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.iletisim button:hover {
+  background-color: #6d0808;
+}
+.hakkimda {
+  max-width: 750px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  text-align: center;
+  color: #2e7d32;
+}
+
+.hakkimda h2 {
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.hakkimda .portre {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 8px rgba(46, 125, 50, 0.3);
+}
+
+.hakkimda p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+
+.hizmetler {
+  max-width: 800px;
+  margin: 3rem auto;
+  background-color: #f1f8e9;
+  padding: 2rem 3rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(130, 190, 50, 0.15);
+  color: #558b2f;
+}
+
+.hizmetler h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.hizmetler ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.hizmetler li {
+  background: white;
+  margin-bottom: 1.5rem;
+  padding: 1.3rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(100, 130, 0, 0.1);
+}
+
+.hizmetler li h3 {
+  margin-bottom: 0.6rem;
+  color: #33691e;
+}
+
+.hizmetler li p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.blog-yazilari {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+.blog-yazilari h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #558b2f;
+}
+
+.yazi {
+  background: #f9fff0;
+  padding: 1.5rem 2rem;
+  margin-bottom: 1.8rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(85, 139, 47, 0.15);
+  color: #33691e;
+}
+
+.yazi h3 {
+  margin-bottom: 0.8rem;
+}
+
+.yazi h5 {
+  margin-bottom: 0.8rem;
+}
+
+.yazi p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.yazi a {
+  color: #8bc34a;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.yazi a:hover {
+  color: #558b2f;
+  text-decoration: underline;
+}
+
+
+.gizli {
+  display: none;
+}
+
+.yazi-baslik {
+  cursor: pointer;
+  color: #0b8015;
+  transition: color 0.3s;
+}
+
+.yazi-baslik:hover {
+  color: #0c7033;
+}

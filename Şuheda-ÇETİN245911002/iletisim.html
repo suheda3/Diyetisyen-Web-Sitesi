@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İletişim - Diyetisyen Belma ÇETİN</title>
+  <link rel="stylesheet" href="diyetisyen.css" />
+</head>
+<body>
+  <header>
+    <h1>Diyetisyen Belma ÇETİN</h1>
+    <button id="menu-dugmesi" aria-label="Menüyü Aç/Kapat">&#9776;</button>
+    <nav id="ana-menu">
+      <ul>
+        <li><a href="index.html">Anasayfa</a></li>
+        <li><a href="hakkimda.html">Hakkımda</a></li>
+        <li><a href="hizmetler.html">Hizmetler</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="iletisim">
+      <h2>Benimle İletişime Geçin</h2>
+      <form id="iletisim-formu" novalidate>
+        <label for="adSoyad">Adınız Soyadınız:</label>
+        <input type="text" id="adSoyad" name="adSoyad" required />
+
+        <label for="email">E-Posta Adresiniz:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="mesaj">Mesajınız:</label>
+        <textarea id="mesaj" name="mesaj" rows="5" required></textarea>
+
+        <button type="submit">Gönder</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Diyetisyen Belma ÇETİN</p>
+  </footer>
+
+  <script src="diyetisyen.js" defer></script>
+</body>
+</html>
